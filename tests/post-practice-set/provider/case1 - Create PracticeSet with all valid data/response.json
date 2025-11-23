@@ -1,0 +1,10 @@
+{
+  "title": "AWS Basics – Networking",
+  "description": "Covers VPCs, subnets, routing, and security groups.",
+  "ownerId": "user_42",
+  "targetExam": "AWS-CLF",
+  "tags": ["aws", "networking", "beginner"],
+  "isPublic": true,
+  "questionCount": 1,
+  "archivedAt": null
+}

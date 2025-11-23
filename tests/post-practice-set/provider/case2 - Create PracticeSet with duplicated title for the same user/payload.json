@@ -1,0 +1,16 @@
+{
+  "title": "AWS Basics – Networking",
+  "description": "Covers VPC, subnets, routing, and security groups.",
+  "targetExam": "AWS-CLF",
+  "tags": ["aws", "networking", "beginner"],
+  "isPublic": true,
+  "questions": [
+    {
+      "prompt": "Which AWS service is used for object storage?",
+      "type": "single_choice",
+      "choices": ["Amazon EC2", "Amazon S3", "Amazon RDS", "AWS Lambda"],
+      "correctChoiceIndex": 1,
+      "tags": ["storage", "aws"]
+    }
+  ]
+}
